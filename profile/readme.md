@@ -1,3 +1,2 @@
 ## Meet Cardify
-Swift is a general-purpose programming language that’s approachable for newcomers and powerful for experts. It’s used to develop everything from apps and system software to cloud services and embedded firmware, and runs on a variety of platforms including macOS, Linux, and Windows.
-
+Cardify is an attendance tracking ecosystem used by organizations to manage and verify onsite people flow. This organization hosts Cardify's products and tools repositories. 
