@@ -8,4 +8,4 @@ in real time, notifying when a person enters or leaves.
 This organization hosts the repositories behind Cardify's platform, kiosks,
 and internal tooling.
 
-Learn more at [cardify.mx](https://cardify.mx).
+Learn more at [cardify.mx](https://cardify.mx)
